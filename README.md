@@ -10,6 +10,8 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
 
 #
 
+<img align="right" alt="Edgerunners" height="190px" src="./src/edgerunners.gif">
+
 <h3 align="left">Connect with me!</h3>
 
 [![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github&logoColor=FF00F6&color:FFF)](https://github.com/arthurgawery-cpu)
@@ -92,3 +94,9 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
     src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=arthurgawery-cpu&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
   />
 </p>
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake-dark.svg">
+  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake.svg">
+</picture>
