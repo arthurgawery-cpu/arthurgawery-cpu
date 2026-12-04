@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/main/src/arcticmonkeys.gif" alt="Arctic Monkeys Banner" width="100%" />
+  <img src="./src/arcticmonkeys.gif" alt="Arctic Monkeys Banner" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1¢er=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
   </a>
 </div>
 
 #
 
-Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias de desenvolvimento, explorando programação, automações e construção de projetos na prática.
+Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias de desenvolvimento, explorando aplicações web, automações, bots e jogos.
 
 #
 
-<img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/main/src/edgerunners.gif">
+<img align="right" alt="Edgerunners" height="190px" src="./src/edgerunners.gif">
 
 <h3 align="left">Connect with me!</h3>
 
@@ -40,6 +40,38 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
 />
 <img 
     align="left" 
+    alt="TypeScript" 
+    title="TypeScript" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="React" 
+    title="React" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Node.js" 
+    title="Node.js" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left"
     alt="HTML"
     title="HTML" 
     width="30px" 
@@ -56,23 +88,15 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
 />
 <img 
     align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
+    alt="Git" 
+    title="Git" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 <img
     align="left"
-    alt="Git"
-    title="Git"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-/>
-<img
-    align="left"
-    alt="GitHub"
+    alt="Github"
     title="GitHub"
     width="30px"
     style="padding-right: 10px;"
@@ -89,7 +113,7 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=arthurgawery-cpu&show_icons=true&locale=pt-br&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+    src="https://github-readme-stats.vercel.app/api?username=arthurgawery-cpu&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
   <img 
     align="left" 
