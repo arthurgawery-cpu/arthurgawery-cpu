@@ -10,7 +10,7 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
 
 #
 
-<img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/main/src/edgerunners.gif">
+<img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/main/src/arcticmonkeys.gif">
 
 <h3 align="left">Connect with me!</h3>
 
