@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1¢er=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
   </a>
 </div>
 
@@ -10,7 +10,7 @@ Me chamo **Arthur**. Atualmente curso **Python**, **Java** e outras tecnologias 
 
 #
 
-<img align="right" alt="Edgerunners" height="190px" src="./src/edgerunners.gif">
+<img align="right" alt="Edgerunners" height="190px" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/main/src/edgerunners.gif">
 
 <h3 align="left">Connect with me!</h3>
 
