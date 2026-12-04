@@ -1,4 +1,6 @@
-## Hi there 👋
+![Uploading banner-arctic-monkeys-v2.gif…]()
+
+
 
 <!--
 **arthurgawery-cpu/arthurgawery-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
