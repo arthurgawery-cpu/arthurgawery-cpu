@@ -1,22 +1,53 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5865F2,100:FF00F6&height=180§ion=header&text=Welcome%20to%20my%20profile!&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5865F2,100:FF00F6&height=185§ion=header&text=Welcome%20to%20my%20profile!&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Automation-8A2BE2?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20Automation%20%7C%20Bots-8A2BE2?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Stack-Python%20%7C%20Java%20%7C%20TypeScript-0D1117?style=for-the-badge" alt="Main Stack" />
   <img src="https://komarev.com/ghpvc/?username=arthurgawery-cpu&label=Profile%20Views&color=FF00F6&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-Me chamo **Arthur**. Atualmente estudo e desenvolvo projetos com **Python**, **Java** e tecnologias web modernas, focando em performance, interfaces escuras e automações.
+Me chamo **Arthur**. Atualmente estudo e desenvolvo com **Python**, **Java**, **TypeScript** e **React**, criando aplicações web, bots, automações e sistemas focados em usabilidade, performance e visual dark.
 
-- 🌱 Aprofundando conhecimentos em **Python**, **Java**, **TypeScript** e **React**
-- ⚙️ Experiência com **aplicações web SPA**, **bots para Discord** e **scripts em Luau**
-- 🛠️ Foco em código limpo, automação de tarefas e desenvolvimento prático
+- 🌱 Evoluindo constantemente em **Python**, **Java**, **TypeScript**, **Node.js** e **Supabase**
+- ⚡ Desenvolvimento de **SPAs modernas**, **bots automatizados** e **sistemas/scripts para jogos**
+- 🎯 Foco em código organizado, automação de rotinas e interfaces limpas
+
+<details>
+  <summary><b>📂 Ver o que eu construo por área (clique para expandir)</b></summary>
+  <br/>
+
+  | Área | O que eu desenvolvo | Ferramentas principais |
+  | :--- | :--- | :--- |
+  | **Web & Interfaces** | Portais web, páginas interativas e layouts dark/glass | React, TypeScript, Vite, Tailwind CSS, HTML/CSS |
+  | **Bots & Automação** | Sistemas automatizados, tickets, comandos e fluxos | Python, Node.js, Java, TypeScript |
+  | **Sistemas & Jogos** | Lógica de jogo, interfaces, persistência e otimizações | Luau, Python, Java, Git |
+
+</details>
+
+---
+
+### 🚀 Featured Work & Focus
+
+| Projeto / Frente | Descrição | Stack |
+| :--- | :--- | :--- |
+| **T7 Store** | Plataforma digital voltada para gamers com foco em catálogo, itens, contas e otimizações. | TypeScript, React, Vite, Tailwind CSS |
+| **Zenith Team Portal** | Portal web full-stack com dados integrados e componentes de interface modernos. | React, TypeScript, Supabase, Tailwind CSS |
+| **Bots & Automações** | Bots e ferramentas para gerenciamento, tickets, recrutamento e automação de processos. | Python, Node.js, Java |
 
 ---
 
@@ -64,9 +95,17 @@ Me chamo **Arthur**. Atualmente estudo e desenvolvo projetos com **Python**, **J
 
 ---
 
-### 📊 GitHub Analytics
+### 🏆 Trophies & GitHub Analytics
 
 <div align="center">
+  <img 
+    src="https://github-profile-trophy.vercel.app/?username=arthurgawery-cpu&theme=radical&no-frame=true&no-bg=true&row=1&column=6" 
+    alt="GitHub Trophies" 
+  />
+</div>
+
+<div align="center">
+  <br/>
   <img 
     height="175" 
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arthurgawery-cpu&theme=github_dark" 
