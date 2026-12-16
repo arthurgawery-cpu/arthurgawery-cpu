@@ -2,13 +2,6 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050505,35:190000,70:990000,100:FF2424&amp;height=190&amp;section=header&amp;text=BEYOND%20THE%20CODE&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=DEVELOP%20%2F%20CREATE%20%2F%20INNOVATE&amp;descSize=13&amp;descColor=FFB3B3&amp;descAlignY=60" alt="Animated red and black header" />
 </div>
 
-<!-- COMMIT_STATS_START -->
-<div align="center">
-  <img src="https://img.shields.io/badge/TOTAL%20COMMITS-TOKEN%20REQUIRED-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Total commits" />
-  <img src="https://img.shields.io/badge/COMMITS%20LAST%207%20DAYS-TOKEN%20REQUIRED-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Commits in the last seven days" />
-</div>
-<!-- COMMIT_STATS_END -->
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=20&amp;duration=2200&amp;pause=700&amp;color=FF3030&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=SOFTWARE+DEVELOPMENT;FULL-STACK+ENGINEERING;AUTOMATION+%26+SYSTEM+ARCHITECTURE;GAME+DEVELOPMENT;BUILDING+IDEAS+INTO+REALITY" alt="Rotating developer specializations" />
 </div>
