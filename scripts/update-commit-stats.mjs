@@ -1,10 +1,12 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const username = process.env.GITHUB_USERNAME;
-const token = process.env.GITHUB_TOKEN;
+const username = process.env.GITHUB_USERNAME || "arthurgawery-cpu";
+const token = process.env.GH_PAT;
 
-if (!username || !token) {
-  throw new Error("Missing GitHub configuration.");
+if (!token) {
+  throw new Error(
+    "GH_PAT is missing. Create a repository Actions secret named GH_PAT with a classic Personal Access Token that has the read:user scope."
+  );
 }
 
 const endpoint = "https://api.github.com/graphql";
@@ -13,86 +15,78 @@ async function graphql(query, variables = {}) {
   const response = await fetch(endpoint, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${token}`,
+      Authorization: "Bearer " + token,
       "Content-Type": "application/json",
       "User-Agent": "GitHub-Commit-Statistics"
     },
     body: JSON.stringify({ query, variables })
   });
 
-  const result = await response.json();
+  const payload = await response.json().catch(() => ({}));
 
-  if (!response.ok || result.errors?.length) {
-    throw new Error(
-      result.errors?.map(error => error.message).join("; ") ||
-      `GitHub API returned ${response.status}`
-    );
+  if (!response.ok || payload.errors?.length || !payload.data) {
+    const details = payload.errors
+      ? payload.errors.map(error => error.message).join("; ")
+      : "GitHub GraphQL returned HTTP " + response.status;
+
+    throw new Error("GitHub GraphQL request failed: " + details);
   }
 
-  return result.data;
+  return payload.data;
 }
 
 async function getCommitCount(from, to) {
-  const query = `
-    query($login: String!, $from: DateTime!, $to: DateTime!) {
-      user(login: $login) {
-        contributionsCollection(from: $from, to: $to) {
-          totalCommitContributions
-        }
-      }
-    }
-  `;
+  const query = [
+    "query($login: String!, $from: DateTime!, $to: DateTime!) {",
+    "  user(login: $login) {",
+    "    contributionsCollection(from: $from, to: $to) {",
+    "      totalCommitContributions",
+    "    }",
+    "  }",
+    "}"
+  ].join("\n");
 
-  const data = await graphql(query, {
-    login: username,
-    from,
-    to
-  });
+  const data = await graphql(query, { login: username, from, to });
 
   if (!data.user) {
-    throw new Error(`GitHub user ${username} was not found.`);
+    throw new Error("GitHub user not found: " + username);
   }
 
   return data.user.contributionsCollection.totalCommitContributions;
 }
 
 async function main() {
-  const profile = await graphql(`
-    query($login: String!) {
-      user(login: $login) {
-        createdAt
-      }
-    }
-  `, {
-    login: username
-  });
+  const profileQuery = [
+    "query($login: String!) {",
+    "  user(login: $login) {",
+    "    createdAt",
+    "  }",
+    "}"
+  ].join("\n");
 
-  const user = profile.user;
+  const profile = await graphql(profileQuery, { login: username });
+  const createdAt = profile.user && profile.user.createdAt;
 
-  if (!user) {
-    throw new Error("Unable to retrieve GitHub profile.");
+  if (!createdAt) {
+    throw new Error("Could not read the GitHub account creation date.");
   }
 
   const now = new Date();
-  const firstYear = new Date(user.createdAt).getUTCFullYear();
+  const firstYear = new Date(createdAt).getUTCFullYear();
   const currentYear = now.getUTCFullYear();
 
   let totalCommits = 0;
 
-  for (let year = firstYear; year <= currentYear; year++) {
-    const from = `${year}-01-01T00:00:00Z`;
-
+  for (let year = firstYear; year <= currentYear; year += 1) {
+    const from = year + "-01-01T00:00:00Z";
     const to = year === currentYear
       ? now.toISOString()
-      : `${year}-12-31T23:59:59Z`;
+      : year + "-12-31T23:59:59Z";
 
     totalCommits += await getCommitCount(from, to);
   }
 
-  const sevenDaysAgo = new Date(
-    now.getTime() - 7 * 24 * 60 * 60 * 1000
-  );
-
+  const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
   const weeklyCommits = await getCommitCount(
     sevenDaysAgo.toISOString(),
     now.toISOString()
@@ -100,36 +94,47 @@ async function main() {
 
   const readmePath = "README.md";
   const readme = await readFile(readmePath, "utf8");
+  const startMarker = "<!-- COMMIT_STATS_START -->";
+  const endMarker = "<!-- COMMIT_STATS_END -->";
+  const startIndex = readme.indexOf(startMarker);
+  const endIndex = readme.indexOf(endMarker);
 
-  const badge = (label, value) => {
+  if (startIndex === -1 || endIndex === -1 || endIndex <= startIndex) {
+    throw new Error("Commit statistics markers are missing or malformed in README.md.");
+  }
+
+  function badge(label, value) {
     const encodedLabel = encodeURIComponent(label);
+    const encodedValue = encodeURIComponent(String(value));
+    const imageUrl =
+      "https://img.shields.io/badge/" +
+      encodedLabel + "-" +
+      encodedValue +
+      "-FF3030?style=for-the-badge&labelColor=090909&logo=github&logoColor=white";
 
-    return `  <img src="https://img.shields.io/badge/${encodedLabel}-${value}-FF3030?style=for-the-badge&labelColor=090909&logo=github&logoColor=white" alt="${label}"/>`;
-  };
+    return '  <img src="' + imageUrl + '" alt="' + label + '" />';
+  }
 
   const replacement = [
-    "<!-- COMMIT_STATS_START -->",
+    startMarker,
     '<div align="center">',
     badge("TOTAL COMMITS", totalCommits),
     badge("COMMITS LAST 7 DAYS", weeklyCommits),
     "</div>",
-    "<!-- COMMIT_STATS_END -->"
+    endMarker
   ].join("\n");
 
-  const marker = /<!-- COMMIT_STATS_START -->[\s\S]*?<!-- COMMIT_STATS_END -->/;
+  const updatedReadme =
+    readme.slice(0, startIndex) +
+    replacement +
+    readme.slice(endIndex + endMarker.length);
 
-  if (!marker.test(readme)) {
-    throw new Error("Commit statistics markers were not found in README.md.");
+  if (updatedReadme !== readme) {
+    await writeFile(readmePath, updatedReadme, "utf8");
   }
 
-  await writeFile(
-    readmePath,
-    readme.replace(marker, replacement),
-    "utf8"
-  );
-
-  console.log(`Total commits: ${totalCommits}`);
-  console.log(`Last 7 days: ${weeklyCommits}`);
+  console.log("Total commits (public and private): " + totalCommits);
+  console.log("Commits in the last 7 days (public and private): " + weeklyCommits);
 }
 
 main().catch(error => {
