@@ -51,99 +51,15 @@ My work combines software engineering, automation, web development, and game dev
 
 ## `02 — DEVELOPMENT AREAS`
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<div align="center">
-&#x20;       \<h3>⌘ Web Development\</h3>
-&#x20;       \<img src="[https://img.shields.io/badge/WEB-APPLICATIONS-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/WEB-APPLICATIONS-FF3030?style=flat-square\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     Building modern web platforms, interactive dashboards, responsive interfaces, and full-stack applications.
-&#x20;     \<br/>\<br/>
-&#x20;     \`React\` \`TypeScript\` \`Vite\` \`Tailwind CSS\`
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<div align="center">
-&#x20;       \<h3>⚙ Automation & Bots\</h3>
-&#x20;       \<img src="[https://img.shields.io/badge/AUTOMATION-SYSTEMS-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/AUTOMATION-SYSTEMS-FF3030?style=flat-square\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     Developing Discord bots, automated workflows, moderation systems, ticket platforms, and community management tools.
-&#x20;     \<br/>\<br/>
-&#x20;     \`Python\` \`Node.js\` \`Java\` \`TypeScript\`
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<div align="center">
-&#x20;       \<h3>🎮 Game Development\</h3>
-&#x20;       \<img src="[https://img.shields.io/badge/GAMEPLAY-ENGINEERING-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/GAMEPLAY-ENGINEERING-FF3030?style=flat-square\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     Creating gameplay mechanics, user interfaces, multiplayer systems, data persistence, and game frameworks.
-&#x20;     \<br/>\<br/>
-&#x20;     \`Luau\` \`Roblox Studio\` \`Python\`
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<div align="center">
-&#x20;       \<h3>◈ Backend & Infrastructure\</h3>
-&#x20;       \<img src="[https://img.shields.io/badge/BACKEND-ARCHITECTURE-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/BACKEND-ARCHITECTURE-FF3030?style=flat-square\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     Working with application logic, database integration, APIs, persistence, deployment, and modular architecture.
-&#x20;     \<br/>\<br/>
-&#x20;     \`Node.js\` \`Supabase\` \`MongoDB\` \`Git\`
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+\<table>   \<tr>     \<td width="50%">       \<div align="center">         \<h3>⌘ Web Development\</h3>         \<img src="[https://img.shields.io/badge/WEB-APPLICATIONS-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/WEB-APPLICATIONS-FF3030?style=flat-square\&labelColor=090909)"/>       \</div>       Building modern web platforms, interactive dashboards, responsive interfaces, and full-stack applications.       \<br/>\<br/>       \`React\` \`TypeScript\` \`Vite\` \`Tailwind CSS\`     \</td>     \<td width="50%">       \<div align="center">         \<h3>⚙ Automation & Bots\</h3>         \<img src="[https://img.shields.io/badge/AUTOMATION-SYSTEMS-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/AUTOMATION-SYSTEMS-FF3030?style=flat-square\&labelColor=090909)"/>       \</div>       Developing Discord bots, automated workflows, moderation systems, ticket platforms, and community management tools.       \<br/>\<br/>       \`Python\` \`Node.js\` \`Java\` \`TypeScript\`     \</td>   \</tr>   \<tr>     \<td width="50%">       \<div align="center">         \<h3>🎮 Game Development\</h3>         \<img src="[https://img.shields.io/badge/GAMEPLAY-ENGINEERING-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/GAMEPLAY-ENGINEERING-FF3030?style=flat-square\&labelColor=090909)"/>       \</div>       Creating gameplay mechanics, user interfaces, multiplayer systems, data persistence, and game frameworks.       \<br/>\<br/>       \`Luau\` \`Roblox Studio\` \`Python\`     \</td>     \<td width="50%">       \<div align="center">         \<h3>◈ Backend & Infrastructure\</h3>         \<img src="[https://img.shields.io/badge/BACKEND-ARCHITECTURE-FF3030?style=flat-square&labelColor=090909](https://img.shields.io/badge/BACKEND-ARCHITECTURE-FF3030?style=flat-square\&labelColor=090909)"/>       \</div>       Working with application logic, database integration, APIs, persistence, deployment, and modular architecture.       \<br/>\<br/>       \`Node.js\` \`Supabase\` \`MongoDB\` \`Git\`     \</td>   \</tr> \</table>
 
 ---
 
 ## `03 — FEATURED PROJECTS`
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:300000,100\:FF2020&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:300000,100\:FF2020\&height=3\&section=header)" />
-\</div>
+\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:300000,100\:FF2020&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:300000,100\:FF2020\&height=3\&section=header)" /> \</div>
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3 align="center">T7 STORE\</h3>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://img.shields.io/badge/DIGITAL-PLATFORM-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/DIGITAL-PLATFORM-FF3030?style=for-the-badge\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     \<br/>
-&#x20;     A digital platform focused on the gaming community, featuring product catalogs, digital items, accounts, and optimized user experiences.
-&#x20;     \<br/>\<br/>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://skillicons.dev/icons?i=react,ts,vite,tailwind&theme=dark](https://skillicons.dev/icons?i=react,ts,vite,tailwind\&theme=dark)" />
-&#x20;     \</div>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3 align="center">ZENITH TEAM PORTAL\</h3>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://img.shields.io/badge/FULL--STACK-PROJECT-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/FULL--STACK-PROJECT-FF3030?style=for-the-badge\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     \<br/>
-&#x20;     A full-stack team management portal with integrated data, modern interface components, and tools for organizing a competitive gaming community.
-&#x20;     \<br/>\<br/>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://skillicons.dev/icons?i=react,ts,supabase,tailwind&theme=dark](https://skillicons.dev/icons?i=react,ts,supabase,tailwind\&theme=dark)" />
-&#x20;     \</div>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td colspan="2" valign="top">
-&#x20;     \<h3 align="center">BOTS & AUTOMATION ECOSYSTEM\</h3>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://img.shields.io/badge/AUTOMATION-DISCORD%20SYSTEMS-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/AUTOMATION-DISCORD%20SYSTEMS-FF3030?style=for-the-badge\&labelColor=090909)"/>
-&#x20;     \</div>
-&#x20;     \<br/>
-&#x20;     A collection of bot development projects focused on community management, moderation, ticket systems, recruitment, interactive commands, and configurable automation.
-&#x20;     \<br/>\<br/>
-&#x20;     \<div align="center">
-&#x20;       \<img src="[https://skillicons.dev/icons?i=python,nodejs,js,ts&theme=dark](https://skillicons.dev/icons?i=python,nodejs,js,ts\&theme=dark)" />
-&#x20;     \</div>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+\<table>   \<tr>     \<td width="50%" valign="top">       \<h3 align="center">T7 STORE\</h3>       \<div align="center">         \<img src="[https://img.shields.io/badge/DIGITAL-PLATFORM-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/DIGITAL-PLATFORM-FF3030?style=for-the-badge\&labelColor=090909)"/>       \</div>       \<br/>       A digital platform focused on the gaming community, featuring product catalogs, digital items, accounts, and optimized user experiences.       \<br/>\<br/>       \<div align="center">         \<img src="[https://skillicons.dev/icons?i=react,ts,vite,tailwind&theme=dark](https://skillicons.dev/icons?i=react,ts,vite,tailwind\&theme=dark)" />       \</div>     \</td>     \<td width="50%" valign="top">       \<h3 align="center">ZENITH TEAM PORTAL\</h3>       \<div align="center">         \<img src="[https://img.shields.io/badge/FULL--STACK-PROJECT-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/FULL--STACK-PROJECT-FF3030?style=for-the-badge\&labelColor=090909)"/>       \</div>       \<br/>       A full-stack team management portal with integrated data, modern interface components, and tools for organizing a competitive gaming community.       \<br/>\<br/>       \<div align="center">         \<img src="[https://skillicons.dev/icons?i=react,ts,supabase,tailwind&theme=dark](https://skillicons.dev/icons?i=react,ts,supabase,tailwind\&theme=dark)" />       \</div>     \</td>   \</tr>   \<tr>     \<td colspan="2" valign="top">       \<h3 align="center">BOTS & AUTOMATION ECOSYSTEM\</h3>       \<div align="center">         \<img src="[https://img.shields.io/badge/AUTOMATION-DISCORD%20SYSTEMS-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/AUTOMATION-DISCORD%20SYSTEMS-FF3030?style=for-the-badge\&labelColor=090909)"/>       \</div>       \<br/>       A collection of bot development projects focused on community management, moderation, ticket systems, recruitment, interactive commands, and configurable automation.       \<br/>\<br/>       \<div align="center">         \<img src="[https://skillicons.dev/icons?i=python,nodejs,js,ts&theme=dark](https://skillicons.dev/icons?i=python,nodejs,js,ts\&theme=dark)" />       \</div>     \</td>   \</tr> \</table>
 
 ---
 
@@ -177,36 +93,7 @@ My work combines software engineering, automation, web development, and game dev
 
 ## `05 — ENGINEERING MINDSET`
 
-\<div align="center">
-&#x20; \<table>
-&#x20;   \<tr>
-&#x20;     \<td align="center" width="25%">
-&#x20;       \<h2>01\</h2>
-&#x20;       \*\*Clean Code\*\*
-&#x20;       \<br/>
-&#x20;       \<sub>Readable and maintainable software.\</sub>
-&#x20;     \</td>
-&#x20;     \<td align="center" width="25%">
-&#x20;       \<h2>02\</h2>
-&#x20;       \*\*Scalability\*\*
-&#x20;       \<br/>
-&#x20;       \<sub>Flexible and modular architectures.\</sub>
-&#x20;     \</td>
-&#x20;     \<td align="center" width="25%">
-&#x20;       \<h2>03\</h2>
-&#x20;       \*\*Performance\*\*
-&#x20;       \<br/>
-&#x20;       \<sub>Efficient solutions and optimized workflows.\</sub>
-&#x20;     \</td>
-&#x20;     \<td align="center" width="25%">
-&#x20;       \<h2>04\</h2>
-&#x20;       \*\*User Experience\*\*
-&#x20;       \<br/>
-&#x20;       \<sub>Intuitive and consistent interfaces.\</sub>
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20; \</table>
-\</div>
+\<div align="center">   \<table>     \<tr>       \<td align="center" width="25%">         \<h2>01\</h2>         \*\*Clean Code\*\*         \<br/>         \<sub>Readable and maintainable software.\</sub>       \</td>       \<td align="center" width="25%">         \<h2>02\</h2>         \*\*Scalability\*\*         \<br/>         \<sub>Flexible and modular architectures.\</sub>       \</td>       \<td align="center" width="25%">         \<h2>03\</h2>         \*\*Performance\*\*         \<br/>         \<sub>Efficient solutions and optimized workflows.\</sub>       \</td>       \<td align="center" width="25%">         \<h2>04\</h2>         \*\*User Experience\*\*         \<br/>         \<sub>Intuitive and consistent interfaces.\</sub>       \</td>     \</tr>   \</table> \</div>
 
 ### My Development Workflow
 
@@ -233,9 +120,7 @@ CONTINUOUS IMPROVEMENT
 
 ## `06 — CURRENT INTERESTS`
 
-\<div align="center">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORING-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/EXPLORING-FF3030?style=for-the-badge\&labelColor=090909)"/>
-\</div>
+\<div align="center">   \<img src="[https://img.shields.io/badge/EXPLORING-FF3030?style=for-the-badge&labelColor=090909](https://img.shields.io/badge/EXPLORING-FF3030?style=for-the-badge\&labelColor=090909)"/> \</div>
 
 | Topic                     | Interests                                                 |
 | :------------------------ | :-------------------------------------------------------- |
@@ -264,9 +149,7 @@ CONTINUOUS IMPROVEMENT
 
 \<br/>
 
-\<div align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=arthurgawery-cpu&theme=dark&hide_border=true&background=090909&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&sideLabels=FFFFFF&dates=888888](https://streak-stats.demolab.com?user=arthurgawery-cpu\&theme=dark\&hide_border=true\&background=090909\&ring=FF3030\&fire=FF3030\&currStreakLabel=FF3030\&sideLabels=FFFFFF\&dates=888888)" alt="GitHub Streak"/>
-\</div>
+\<div align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=arthurgawery-cpu&theme=dark&hide_border=true&background=090909&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&sideLabels=FFFFFF&dates=888888](https://streak-stats.demolab.com?user=arthurgawery-cpu\&theme=dark\&hide_border=true\&background=090909\&ring=FF3030\&fire=FF3030\&currStreakLabel=FF3030\&sideLabels=FFFFFF\&dates=888888)" alt="GitHub Streak"/> \</div>
 
 \<br/>
 
@@ -286,19 +169,8 @@ CONTINUOUS IMPROVEMENT
 
 ## `10 — LET'S CONNECT`
 
-\<div align="center">
-&#x20; \<a href="[https://github.com/arthurgawery-cpu](https://github.com/arthurgawery-cpu)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=FF3030](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=FF3030)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://discord.com/users/1459484823864344660](https://discord.com/users/1459484823864344660)">
-&#x20;   \<img src="[https://img.shields.io/badge/DISCORD-090909?style=for-the-badge&logo=discord&logoColor=FF3030](https://img.shields.io/badge/DISCORD-090909?style=for-the-badge\&logo=discord\&logoColor=FF3030)" alt="Discord"/>
-&#x20; \</a>
-\</div>
+\<div align="center">   \<a href="[https://github.com/arthurgawery-cpu](https://github.com/arthurgawery-cpu)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=FF3030](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=FF3030)" alt="GitHub"/>   \</a>   \<a href="[https://discord.com/users/1459484823864344660](https://discord.com/users/1459484823864344660)">     \<img src="[https://img.shields.io/badge/DISCORD-090909?style=for-the-badge&logo=discord&logoColor=FF3030](https://img.shields.io/badge/DISCORD-090909?style=for-the-badge\&logo=discord\&logoColor=FF3030)" alt="Discord"/>   \</a> \</div>
 
 \<br/>
 
-\<div align="center">
-&#x20; \<h3>THINK. BUILD. IMPROVE.\</h3>
-&#x20; \<p>\<i>Great software is built through curiosity, consistency, and attention to detail.\</i>\</p>
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF2424,35:990000,70:190000,100:050505&height=150&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF2424,35:990000,70:190000,100:050505\&height=150\&section=footer)" alt="Animated Footer"/>
-\</div>
+\<div align="center">   \<h3>THINK. BUILD. IMPROVE.\</h3>   \<p>\<i>Great software is built through curiosity, consistency, and attention to detail.\</i>\</p>   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF2424,35:990000,70:190000,100:050505&height=150&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF2424,35:990000,70:190000,100:050505\&height=150\&section=footer)" alt="Animated Footer"/> \</div>
