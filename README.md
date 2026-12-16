@@ -1,151 +1,186 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5865F2,100:FF00F6&height=185§ion=header&text=Welcome%20to%20my%20profile!&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
+ <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:7A1010,100:FF3030&height=200&section=header&text=ARTHUR%20BATISTA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AUTOMATION&descSize=14&descAlignY=60&descColor=E0E0E0" alt="Profile Header" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20Automation%20%7C%20Bots-8A2BE2?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20Java%20%7C%20TypeScript-0D1117?style=for-the-badge" alt="Main Stack" />
-  <img src="https://komarev.com/ghpvc/?username=arthurgawery-cpu&label=Profile%20Views&color=FF00F6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF3B3B&center=true&vCenter=true&width=750&lines=Building+digital+experiences.;Developing+automation+and+Discord+bots.;Creating+modern+web+applications.;Turning+ideas+into+working+software." alt="Typing SVG" />
 </div>
 
 <div align="center">
-  <br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20%7C%20AUTOMATION%20%7C%20GAME%20DEV-FF3030?style=for-the-badge&labelColor=0D1117" alt="Focus" />
+  <img src="https://img.shields.io/badge/STACK-PYTHON%20%7C%20JAVA%20%7C%20TYPESCRIPT-FF3030?style=for-the-badge&labelColor=0D1117" alt="Main Stack" />
+  <img src="https://komarev.com/ghpvc/?username=arthurgawery-cpu&label=PROFILE%20VIEWS&color=FF3030&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/arthurgawery-cpu">
+    <img src="https://img.shields.io/badge/GitHub-arthurgawery--cpu-181717?style=flat-square&logo=github&logoColor=FF3030" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Always%20Building-FF3030?style=flat-square&labelColor=0D1117" alt="Status" />
+  <img src="https://img.shields.io/badge/Location-Brazil-FF3030?style=flat-square&labelColor=0D1117" alt="Location" />
 </div>
 
 ---
 
-### 👨‍💻 About Me
+## `01 / ABOUT ME`
 
-Me chamo **Arthur**. Atualmente estudo e desenvolvo com **Python**, **Java**, **TypeScript** e **React**, criando aplicações web, bots, automações e sistemas focados em usabilidade, performance e visual dark.
+I'm **Arthur**, a software developer focused on building applications, automation systems, bots, and interactive experiences.
 
-- 🌱 Evoluindo constantemente em **Python**, **Java**, **TypeScript**, **Node.js** e **Supabase**
-- ⚡ Desenvolvimento de **SPAs modernas**, **bots automatizados** e **sistemas/scripts para jogos**
-- 🎯 Foco em código organizado, automação de rotinas e interfaces limpas
+I enjoy working across different areas of software development, combining functionality, performance, maintainability, and modern interface design.
+
+My main interests include:
+
+- **Full-Stack Development** — Modern web applications and interactive interfaces.
+- **Automation & Bots** — Discord bots, management systems, and automated workflows.
+- **Game Development** — Gameplay systems, UI, data management, and multiplayer experiences.
+- **Software Engineering** — Modular architecture, clean code, and scalable solutions.
+
+Currently exploring and improving my skills in **Python, Java, TypeScript, React, Node.js, and Supabase**.
+
+---
+
+## `02 / WHAT I BUILD`
 
 <details>
-  <summary><b>📂 Ver o que eu construo por área (clique para expandir)</b></summary>
+  <summary><b>Explore my development areas</b></summary>
   <br/>
 
-  | Área | O que eu desenvolvo | Ferramentas principais |
+  | Area | Focus | Technologies |
   | :--- | :--- | :--- |
-  | **Web & Interfaces** | Portais web, páginas interativas e layouts dark/glass | React, TypeScript, Vite, Tailwind CSS, HTML/CSS |
-  | **Bots & Automação** | Sistemas automatizados, tickets, comandos e fluxos | Python, Node.js, Java, TypeScript |
-  | **Sistemas & Jogos** | Lógica de jogo, interfaces, persistência e otimizações | Luau, Python, Java, Git |
+  | **Web Development** | Web platforms, dashboards, SPAs, and responsive interfaces | React, TypeScript, Vite, Tailwind CSS |
+  | **Bots & Automation** | Discord bots, moderation, tickets, and automated workflows | Python, Node.js, Java |
+  | **Game Development** | Gameplay logic, UI systems, data persistence, and multiplayer | Luau, Roblox Studio |
+  | **Backend & Data** | APIs, application logic, database integration, and persistence | Node.js, Python, Supabase |
+  | **Developer Tools** | Version control, deployment, and development environments | Git, GitHub, Linux |
 
 </details>
 
 ---
 
-### 🚀 Featured Work & Focus
+## `03 / FEATURED PROJECTS`
 
-| Projeto / Frente | Descrição | Stack |
-| :--- | :--- | :--- |
-| **T7 Store** | Plataforma digital voltada para gamers com foco em catálogo, itens, contas e otimizações. | TypeScript, React, Vite, Tailwind CSS |
-| **Zenith Team Portal** | Portal web full-stack com dados integrados e componentes de interface modernos. | React, TypeScript, Supabase, Tailwind CSS |
-| **Bots & Automações** | Bots e ferramentas para gerenciamento, tickets, recrutamento e automação de processos. | Python, Node.js, Java |
-
----
-
-### 🔗 Connect with me
-
-<p align="left">
-  <a href="https://discord.com/users/1459484823864344660" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://github.com/arthurgawery-cpu" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF00F6" alt="GitHub" />
-  </a>
-</p>
-
----
-
-### ⚡ Tech Stack
-
-**Linguagens**
-<p align="left">
-  <img alt="Python" title="Python" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="Java" title="Java" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img alt="TypeScript" title="TypeScript" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img alt="JavaScript" title="JavaScript" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img alt="Lua" title="Luau / Lua" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" />
-</p>
-
-**Front-end & UI**
-<p align="left">
-  <img alt="React" title="React" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img alt="Vite" title="Vite" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" />
-  <img alt="Tailwind CSS" title="Tailwind CSS" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
-  <img alt="HTML5" title="HTML5" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS3" title="CSS3" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-</p>
-
-**Back-end, Banco & Ferramentas**
-<p align="left">
-  <img alt="Node.js" title="Node.js" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
-  <img alt="Supabase" title="Supabase" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" />
-  <img alt="Linux" title="Linux" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-  <img alt="Git" title="Git" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="GitHub" title="GitHub" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">T7 Store</h3>
+      <p align="center">
+        A digital platform designed for gamers, focused on catalog management, digital products, accounts, and performance optimization.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/TypeScript-FF3030?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-FF3030?style=flat-square&logo=react&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-FF3030?style=flat-square&logo=vite&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">Zenith Team Portal</h3>
+      <p align="center">
+        A full-stack web portal featuring integrated data, modern UI components, and tools for team management.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-FF3030?style=flat-square&logo=react&logoColor=white" />
+        <img src="https://img.shields.io/badge/Supabase-FF3030?style=flat-square&logo=supabase&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-FF3030?style=flat-square&logo=tailwindcss&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">Bots & Automation Systems</h3>
+      <p align="center">
+        Development of Discord bots and automation tools involving moderation, ticket management, recruitment, community systems, and configurable workflows.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-FF3030?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-FF3030?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Discord.js-FF3030?style=flat-square&logo=discord&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🏆 Trophies & GitHub Analytics
+## `04 / TECHNOLOGIES & TOOLS`
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,lua&theme=dark" alt="Programming Languages" />
+</p>
+
+### Frontend & UI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css&theme=dark" alt="Frontend Technologies" />
+</p>
+
+### Backend, Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,mongodb,linux,git,github&theme=dark" alt="Backend and Tools" />
+</p>
+
+### Development Environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,robloxstudio,bash,npm&theme=dark" alt="Development Tools" />
+</p>
+
+---
+
+## `05 / GITHUB ANALYTICS`
 
 <div align="center">
-  <img 
-    src="https://github-profile-trophy.vercel.app/?username=arthurgawery-cpu&theme=radical&no-frame=true&no-bg=true&row=1&column=6" 
-    alt="GitHub Trophies" 
-  />
+  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=arthurgawery-cpu&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
 </div>
 
+<br/>
+
 <div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=arthurgawery-cpu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF3030&icon_color=FF3030&text_color=C9D1D9&ring_color=FF3030&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthurgawery-cpu&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF3030&text_color=C9D1D9&langs_count=8" alt="Most Used Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=arthurgawery-cpu&theme=dark&hide_border=true&background=0D1117&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&sideLabels=C9D1D9&dates=888888" alt="GitHub Contribution Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=arthurgawery-cpu&bg_color=0D1117&color=C9D1D9&line=FF3030&point=FFFFFF&area=true&area_color=7A1010&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+</div>
+
+---
+
+## `06 / CONTRIBUTION ACTIVITY`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</div>
+
+---
+
+## `07 / CONNECT WITH ME`
+
+<div align="center">
+  <a href="https://github.com/arthurgawery-cpu">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF3030" alt="GitHub" />
+  </a>
+  <a href="https://discord.com/users/1459484823864344660">
+    <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=FF3030" alt="Discord" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <i>Building with purpose. Improving with every commit.</i>
   <br/>
-  <img 
-    height="175" 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arthurgawery-cpu&theme=github_dark" 
-    alt="GitHub Stats" 
-  />
-  <img 
-    height="175" 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arthurgawery-cpu&theme=github_dark" 
-    alt="Top Languages" 
-  />
-</div>
-
-<div align="center">
-  <img 
-    height="175" 
-    src="https://streak-stats.demolab.com?user=arthurgawery-cpu&theme=dark&hide_border=true&background=0D1117&ring=FF00F6&fire=FF00F6&currStreakLabel=FFFFFF" 
-    alt="GitHub Streak" 
-  />
-</div>
-
-<div align="center">
-  <img 
-    width="95%" 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=arthurgawery-cpu&bg_color=0D1117&color=FFFFFF&line=FF00F6&point=5865F2&area=true&hide_border=true" 
-    alt="Contribution Activity Graph" 
-  />
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/arthurgawery-cpu/arthurgawery-cpu/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00F6,50:5865F2,100:0D1117&height=100§ion=footer" alt="Footer Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3030,50:7A1010,100:080808&height=115&section=footer" alt="Profile Footer" />
 </div>
