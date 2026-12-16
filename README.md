@@ -4,8 +4,8 @@
 
 <!-- COMMIT_STATS_START -->
 <div align="center">
-  <img src="https://img.shields.io/badge/TOTAL%20COMMITS-calculating-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Total commits" />
-  <img src="https://img.shields.io/badge/COMMITS%20LAST%207%20DAYS-calculating-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Commits in the last seven days" />
+  <img src="https://img.shields.io/badge/TOTAL%20COMMITS-TOKEN%20REQUIRED-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Total commits" />
+  <img src="https://img.shields.io/badge/COMMITS%20LAST%207%20DAYS-TOKEN%20REQUIRED-FF3030?style=for-the-badge&amp;labelColor=090909&amp;logo=github&amp;logoColor=white" alt="Commits in the last seven days" />
 </div>
 <!-- COMMIT_STATS_END -->
 
